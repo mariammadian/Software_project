@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "role": "SYSTEM_ADMIN",
+      "user_id": "U001",
+      "name": "System Admin",
+      "email": "sysadmin@cu.edu.eg",
+      "phone_number": "01000000001",
+      "password_hash": "2896329977d8b8d4f8035a3c87a44b20$c80171175bb466454a6a7a4410885f7af20f44720783dc65bd4741d58718d8ab",
+      "failed_logins": 0,
+      "locked_until": null,
+      "admin_id": "SA-1"
+    },
+    {
+      "role": "PARKING_ADMIN",
+      "user_id": "U002",
+      "name": "Parking Admin",
+      "email": "parkingadmin@cu.edu.eg",
+      "phone_number": "01000000002",
+      "password_hash": "2896329977d8b8d4f8035a3c87a44b20$c80171175bb466454a6a7a4410885f7af20f44720783dc65bd4741d58718d8ab",
+      "failed_logins": 0,
+      "locked_until": null,
+      "staff_id": "PA-1"
+    },
+    {
+      "role": "SECURITY_OFFICER",
+      "user_id": "U003",
+      "name": "Security Officer",
+      "email": "security@cu.edu.eg",
+      "phone_number": "01000000003",
+      "password_hash": "2896329977d8b8d4f8035a3c87a44b20$c80171175bb466454a6a7a4410885f7af20f44720783dc65bd4741d58718d8ab",
+      "failed_logins": 0,
+      "locked_until": null,
+      "security_id": "SO-1"
+    },
+    {
+      "role": "STUDENT",
+      "user_id": "U004",
+      "name": "Demo Student",
+      "email": "student@stud.cu.edu.eg",
+      "phone_number": "01000000004",
+      "password_hash": "2896329977d8b8d4f8035a3c87a44b20$c80171175bb466454a6a7a4410885f7af20f44720783dc65bd4741d58718d8ab",
+      "failed_logins": 0,
+      "locked_until": null,
+      "student_id": "20256031"
+    },
+    {
+      "role": "FACULTY",
+      "user_id": "U005",
+      "name": "Demo Faculty",
+      "email": "faculty@cu.edu.eg",
+      "phone_number": "01000000005",
+      "password_hash": "2896329977d8b8d4f8035a3c87a44b20$c80171175bb466454a6a7a4410885f7af20f44720783dc65bd4741d58718d8ab",
+      "failed_logins": 0,
+      "locked_until": null,
+      "staff_id": "F-100",
+      "department": "Computer Science"
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "V001",
+      "owner_id": "U004",
+      "plate_letters": "ABC",
+      "plate_number": "4567",
+      "model": "Hyundai",
+      "colour": "red",
+      "plate_picture": "gds",
+      "car_picture": "sed",
+      "registered_at": "2026-12-07 19:43:45"
+    }
+  ],
+  "applications": [],
+  "permits": [],
+  "payments": [],
+  "zones": [
+    {
+      "zone_id": "Z001",
+      "zone_name": "Zone A - Main Gate",
+      "total_capacity": 50,
+      "free_spaces": 50
+    },
+    {
+      "zone_id": "Z002",
+      "zone_name": "Zone B - Library",
+      "total_capacity": 30,
+      "free_spaces": 30
+    },
+    {
+      "zone_id": "Z003",
+      "zone_name": "Zone C - Staff",
+      "total_capacity": 20,
+      "free_spaces": 20
+    }
+  ],
+  "visitor_passes": [],
+  "gate_logs": [],
+  "violations": [],
+  "fines": [],
+  "counters": {
+    "users": 5,
+    "vehicles": 1,
+    "applications": 0,
+    "permits": 0,
+    "payments": 0,
+    "zones": 3,
+    "visitor_passes": 0,
+    "gate_logs": 0,
+    "violations": 0,
+    "fines": 0
+  },
+  "fine_schedule": {
+    "Parking without a valid permit": 500.0,
+    "Parking in a restricted zone": 300.0,
+    "Blocking another vehicle": 250.0,
+    "Parking in a disabled space": 1000.0
+  },
+  "audit": [
+    {
+      "when": "2026-12-07 19:43:45",
+      "actor": "U004",
+      "action": "REGISTER_VEHICLE",
+      "details": "V001 ABC 4567"
+    }
+  ]
+}
