@@ -11,7 +11,7 @@ class ParkingAdminView(BaseView):
 
     def options(self):
         return [
-            ("Review pending applications (FR3)", self.review),
+            ("Review pending applications ", self.review),
             ("All applications", self.all_applications),
         ]
 
@@ -44,10 +44,10 @@ class SecurityOfficerView(BaseView):
 
     def options(self):
         return [
-            ("Issue a visitor pass (FR7)", self.issue_pass),
-            ("Record a violation (FR9)", self.record_violation),
+            ("Issue a visitor pass ", self.issue_pass),
+            ("Record a violation ", self.record_violation),
             ("Visitor passes", self.passes),
-            ("Gate entry log (FR8)", self.gate_log),
+            ("Gate entry log ", self.gate_log),
             ("All fines", self.fines),
         ]
 
@@ -92,9 +92,9 @@ class SystemAdminView(BaseView):
             ("Add or edit a parking zone", self.configure_zone),
             ("Create a staff account", self.create_staff),
             ("List users", self.list_users),
-            ("Run the daily check now (FR5 reminders and expiry)", self.daily_check),
+            ("Run the daily check now ", self.daily_check),
             ("Move the demo clock forward (for testing)", self.move_clock),
-            ("Audit log (NFR2)", self.audit_log),
+            ("Audit log ", self.audit_log),
         ]
 
     def configure_zone(self):
