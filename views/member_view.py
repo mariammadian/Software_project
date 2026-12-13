@@ -9,14 +9,14 @@ class MemberView(BaseView):
 
     def options(self):
         return [
-            ("Register a vehicle (FR1)", self.register_vehicle),
+            ("Register a vehicle ", self.register_vehicle),
             ("My vehicles", self.my_vehicles),
-            ("Apply for a permit (FR2)", self.apply_permit),
+            ("Apply for a permit ", self.apply_permit),
             ("My applications and permits", self.my_permits),
-            ("Pay permit fee (FR10)", self.pay_permit),
-            ("Free spaces per zone (FR6)", self.free_spaces),
-            ("My fines (FR11)", self.my_fines),
-            ("Pay a fine (FR11)", self.pay_fine),
+            ("Pay permit fee ", self.pay_permit),
+            ("Free spaces per zone ", self.free_spaces),
+            ("My fines ", self.my_fines),
+            ("Pay a fine ", self.pay_fine),
         ]
 
     def register_vehicle(self):
