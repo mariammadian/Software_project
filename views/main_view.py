@@ -28,8 +28,8 @@ class MainView:
             header(f"Campus Parking Management System   [{self.app.clock.now():%d %b %Y %I:%M %p}]")
             print("  1. Log in")
             print("  2. Sign up (Student or Faculty)")
-            print("  3. Gate hardware simulator (FR6, FR8)")
-            print("  4. Free spaces per zone (FR6)")
+            print("  3. Gate hardware simulator ")
+            print("  4. Free spaces per zone ")
             print("  0. Exit")
             pick = ask("Choose")
             try:
