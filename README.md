@@ -81,7 +81,8 @@ campus_parking/
   services/                outside systems behind interfaces (clock, email/SMS, payment gateway, password hashing)
   repository/              data storage (in memory and JSON file)
   tests/                   pytest acceptance tests
-  docs/Refined_Class_Diagram.drawio   refined design (open in draw.io)
+  Class diagram refined/   refined design (open the .drawio in draw.io)
+  Manual tests/            manual test log and screenshots for AT1 to AT11
 ```
 
 ## Where each FR is in the code
