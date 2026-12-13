@@ -2,6 +2,17 @@
 
 SCS251 Fundamentals of Software Engineering, Team T15 (TA Dina Amr, Dr. Lamia Abo Zaid)
 
+## Team T15
+
+| Name | Student ID | Sections |
+|---|---|---|
+| Nour Ahmed Nabil | 20257005 | README + refined class diagram |
+| Jomana Mohamed Mahmoud | 20255008 | Manual testing FR2 to FR5, FR10 |
+| Alia Yehia Khalaf Ibrahim | 20255106 | Manual testing FR6 to FR8 |
+| Mariam Mohamed Madian (Team Leader) | 20256031 | Generating the code, manual testing FR9, FR11, checking the pytest bonus runs, repo + final merge |
+| Ziad Mohamed Bakri | 20255060 | No Phase 3 contribution |
+
+
 A console app in Python that implements the design from Phase 1 and Phase 2. It follows MVC, saves its data to a local JSON file, and has automated tests for all 11 acceptance tests from Section 10.
 
 ## How to run
